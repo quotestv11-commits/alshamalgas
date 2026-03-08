@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Al Shamal Gas</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+color:#333;
+}
+
+header{
+background:#0a3d62;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+nav{
+background:#1e5f8a;
+text-align:center;
+padding:12px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(135deg,#0a3d62,#1e5f8a);
+color:white;
+padding:70px 20px;
+text-align:center;
+}
+
+.hero h2{
+font-size:30px;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:12px 22px;
+background:white;
+color:#0a3d62;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+section{
+padding:40px;
+max-width:1000px;
+margin:auto;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.price{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+}
+
+.order{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+}
+
+.reviews{
+background:white;
+padding:30px;
+border-radius:10px;
+}
+
+.safety{
+background:white;
+padding:30px;
+border-radius:10px;
+}
+
+footer{
+background:#0a3d62;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+select{
+padding:10px;
+font-size:16px;
+}
+
+.floating{
+position:fixed;
+bottom:20px;
+right:20px;
+}
+
+.float-btn{
+display:block;
+margin-top:10px;
+background:#25D366;
+color:white;
+border:none;
+padding:12px 18px;
+border-radius:30px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.float-btn2{
+background:#0a3d62;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Al Shamal Gas</h1>
+
+<p>Safe & Reliable LPG Gas Supply</p>
+
+</header>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#price">Gas Price</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<div class="hero">
+
+<h2>24/7 Emergency Gas Delivery</h2>
+
+<p>Fast and reliable LPG cylinder delivery across Doha</p>
+
+<button class="btn" onclick="callNow()">Call Now</button>
+
+</div>
+
+<section class="order">
+
+<h2>Order Gas Online</h2>
+
+<p>Select cylinder quantity</p>
+
+<select id="quantity">
+
+<option value="1">1 Cylinder</option>
+<option value="2">2 Cylinders</option>
+<option value="3">3 Cylinders</option>
+<option value="4">4 Cylinders</option>
+
+</select>
+
+<br><br>
+
+<button onclick="simpleOrder()" class="btn">
+Order Gas
+</button>
+
+<br><br>
+
+<button onclick="sendLocation()" class="btn">
+Order Gas With Location
+</button>
+
+</section>
+
+<section id="services">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Home Gas Supply</h3>
+<p>Reliable LPG gas delivery for homes.</p>
+</div>
+
+<div class="card">
+<h3>Restaurant Supply</h3>
+<p>Continuous gas supply for restaurants.</p>
+</div>
+
+<div class="card">
+<h3>Cylinder Delivery</h3>
+<p>Fast cylinder delivery across Doha.</p>
+</div>
+
+<div class="card">
+<h3>Commercial Supply</h3>
+<p>Gas solutions for businesses.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="price">
+
+<div class="price">
+
+<h2>Gas Price</h2>
+
+<p><b>12 KG Cylinder:</b> 15 QAR</p>
+
+<p><b>Delivery Charge:</b> 2 QAR</p>
+
+<p><b>Delivery Time:</b> 30 – 60 Minutes</p>
+
+</div>
+
+</section>
+
+<section class="reviews">
+
+<h2>Customer Reviews</h2>
+
+<p>⭐⭐⭐⭐⭐ Very fast delivery service.</p>
+<p>⭐⭐⭐⭐⭐ Reliable gas supplier in Doha.</p>
+<p>⭐⭐⭐⭐⭐ Excellent customer support.</p>
+
+</section>
+
+<section class="safety">
+
+<h2>Gas Safety Tips</h2>
+
+<ul>
+
+<li>Always keep the cylinder upright</li>
+<li>Check the regulator regularly</li>
+<li>Keep cylinder away from heat</li>
+<li>Ensure proper ventilation</li>
+
+</ul>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<p><b>Phone:</b> +97455390094</p>
+
+<p><b>WhatsApp:</b> +97455390094</p>
+
+<p><b>Location:</b> Birkath Al Awamer, Doha, Qatar</p>
+
+<iframe
+src="https://maps.google.com/maps?q=25.286106,51.534817&z=15&output=embed"
+width="100%"
+height="300"
+style="border:0;">
+</iframe>
+
+</section>
+
+<footer>
+
+<p>© 2026 Al Shamal Gas</p>
+
+</footer>
+
+<div class="floating">
+
+<button onclick="simpleOrder()" class="float-btn">
+Order Gas
+</button>
+
+<button onclick="sendLocation()" class="float-btn float-btn2">
+Order With Location
+</button>
+
+</div>
+
+<script>
+
+function callNow(){
+window.location.href="tel:+97455390094";
+}
+
+function simpleOrder(){
+
+var qty=document.getElementById("quantity").value;
+
+var message=qty+" x 12kg Gas Cylinder";
+
+var url="https://wa.me/97455390094?text="+encodeURIComponent(message);
+
+window.location.href=url;
+
+}
+
+function sendLocation(){
+
+var qty=document.getElementById("quantity").value;
+
+if(!navigator.geolocation){
+
+alert("Location not supported");
+
+return;
+
+}
+
+navigator.geolocation.getCurrentPosition(function(position){
+
+var lat=position.coords.latitude;
+var lon=position.coords.longitude;
+
+var map="https://maps.google.com/?q="+lat+","+lon;
+
+var message=qty+" x 12kg Gas Cylinder\nLocation:\n"+map;
+
+var url="https://wa.me/97455390094?text="+encodeURIComponent(message);
+
+window.location.href=url;
+
+});
+
+}
+
+</script>
+
+</body>
+
+</html>
